@@ -1,0 +1,22 @@
+2026-12-01 09:00:00 INFO Server started
+2026-12-01 09:01:00 INFO Database connected
+2026-12-01 09:02:00 WARNING Memory usage high
+2026-12-01 09:03:00 INFO Request completed
+2026-12-01 09:04:00 ERROR Database timeout
+2026-12-01 09:05:00 INFO Cache refreshed
+2026-12-01 09:06:00 WARNING Disk space low
+2026-12-01 09:07:00 INFO User logged in
+2026-12-01 09:08:00 ERROR Request failed
+2026-12-01 09:09:00 INFO Request completed
+2026-12-01 09:10:00 INFO Backup started
+2026-12-01 09:11:00 WARNING Slow request detected
+2026-12-01 09:12:00 INFO Backup completed
+2026-12-01 09:13:00 ERROR Connection lost
+2026-12-01 09:14:00 INFO Database connected
+2026-12-01 09:15:00 WARNING Memory usage high
+2026-12-01 09:16:00 INFO Request completed
+2026-12-01 09:17:00 ERROR File not found
+2026-12-01 09:18:00 INFO Health check passed
+2026-12-01 09:19:00 INFO Cache refreshed
+2026-12-01 09:20:00 WARNING Disk space low
+2026-12-01 09:21:00 INFO Server running
